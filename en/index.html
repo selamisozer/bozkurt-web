@@ -7,7 +7,7 @@
   <meta name="description" content="BOZKURT-BF: engineering and manufacturing strength in heavy industry, with Betonstar concrete pumps and Fermec construction equipment." />
   <link rel="icon" href="../assets/favicon.png" type="image/png" />
   <link rel="apple-touch-icon" href="../assets/favicon.png" />
-  <link rel="stylesheet" href="../assets/css/site.css?v=20261157" />
+  <link rel="stylesheet" href="../assets/css/site.css?v=20261159" />
   <!-- i18n:head -->
   <link rel="canonical" href="https://bozkurt-bf.com/en/" />
   <meta name="theme-color" content="#214080" />
@@ -677,8 +677,8 @@
       }
 
       skip.addEventListener('click', finalize);
-      if (document.readyState === 'complete') start();
-      else window.addEventListener('load', start, { once: true });
+      // Ana sayfa animasyonsuz açılır: doğrudan final kompozisyon.
+      finalize();
     })();
   </script>
 
